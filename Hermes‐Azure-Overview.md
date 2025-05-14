@@ -1,5 +1,5 @@
 # Project Title
-Hermes - Azure 
+Hermes - Azure : Trusted Environmental Supply Chain Monitoring
 **Topic C: Trusted Environmental Supply Chain Monitoring**
 
 
@@ -16,3 +16,13 @@ Stakeholders can visualize enviromental parameters on the m5core2, a lightweight
 
 
 # Deliverables and KPIs 
+​
+Data Integrity: 100% verification of data authenticity through blockchain validation, with no possibility of undetected tampering.​
+
+Network Performance: <Y second latency between sensor reading and blockchain commitment under normal operation.​
+
+Alert Responsiveness: Critical threshold violations trigger alerts within X seconds of detection.​
+
+User Interface Responsiveness: M5Core2 display updates within Z seconds of receiving new sensor data and alerts.
+
+we need one more here
