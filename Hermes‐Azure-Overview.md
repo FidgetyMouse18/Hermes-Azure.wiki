@@ -11,9 +11,34 @@ Each shipping container/ section of the supply chain is equipped with a lightwei
 
 Stakeholders can visualize enviromental parameters on the m5core2, a lightweight LCD screen that displays thresholds for the desired … .If a predefined threshold is exceeded, the system immediately triggers a warning through this interface. End users can also verify the complete handling history of products as well as historical data on a dashboard.
 
-# Sensor Integration 
+# Sensor Integration
 
-## Equipment 
+## System Architecture
+
+### Hardware Components:
+
+Mobile Nodes:
+
+ - Thingy52 Nordic Boards running ZephyrOS
+ - Environmental sensors: temperature, humidity, accelerometer (shock detection)
+ - Battery power with power management
+ - BLE wireless communication
+
+
+Base Node:
+
+ - Nordic NRF52840DK
+ - Network connectivity (WiFi/Ethernet)
+ - Manages the blockchain 
+ - Collects data from Sensor Nodes 
+
+
+User Interface Node:
+
+ - M5Core2 (serving as an actuator with display and vibration capabilities)
+ - Touchscreen interface for configuration and alerts
+ - Real-time visualization of environmental data
+ - Warnings if enviromental parameters exceed predefined thresholds
 
 
 # Deliverables and KPIs 
