@@ -1,6 +1,4 @@
-# System Overview 
-
-## Hardware Architecture - Block Diagram of System
+# Project Block Diagram
 
 ![Block Diagram drawio](https://github.com/user-attachments/assets/ad46cef7-60df-4c25-bd13-2d8b7a5f74d6)
 
