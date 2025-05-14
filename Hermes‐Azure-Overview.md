@@ -13,9 +13,7 @@ Stakeholders can visualize enviromental parameters on the m5core2, a lightweight
 
 # Sensor Integration
 
-## System Architecture
-
-### Hardware Components:
+## System Hardware
 
 Mobile Nodes:
 
@@ -39,6 +37,8 @@ User Interface Node:
  - Touchscreen interface for configuration and alerts
  - Real-time visualization of environmental data
  - Warnings if enviromental parameters exceed predefined thresholds
+
+## Sensor Information
 
 
 # Deliverables and KPIs 
