@@ -29,7 +29,6 @@ gantt
     title Hermes-Azure: Trusted Environmental Supply Chain Monitoring Timeline (Starting May 12, 2025)
     dateFormat  YYYY-MM-DD
     excludes    weekends
-    %% `%%` is a comment in mermaid syntax
 
     section Planning & System Design
     Research & System Architecture Design     :done, crit, 2025-05-12, 3d
