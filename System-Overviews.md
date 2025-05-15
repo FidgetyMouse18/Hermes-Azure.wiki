@@ -21,35 +21,36 @@ Our project is mainly operating in the Data and Information Levels of this pyram
 
 ## Gantt
 ```mermaid
-title Hermes-Azure Project Timeline (Starting May 12, 2025)
+gantt
+    title Hermes-Azure: Trusted Environmental Supply Chain Monitoring Timeline (Starting May 12, 2025)
     dateFormat  YYYY-MM-DD
     excludes    weekends
     %% `%%` is a comment in mermaid syntax
 
-    section Planning
-    Research and Initial Design             :done, 2025-05-12, 3d
-    Project Milestone 1 Prep              :crit, 2025-05-13, 2025-05-16
+    section Planning & System Design
+    Research & System Architecture Design     :done, crit, 2025-05-12, 3d
+    Project Milestone 1 Prep & Report       :crit, 2025-05-13, 2025-05-16
 
-    section Mobile Node (Thingy52)
-    ZephyrOS & Core Sensor Integration (Temp,Hum,Accel) : 2025-05-14, 3d
-    BLE Data Packaging & Transmission       : 2025-05-19, 2d
-    Advanced Sensors & Power Management     : 2025-05-21, 3d
+    section Mobile Node Development (Thingy52)
+    Thingy52: ZephyrOS & Core Sensor Drivers (Temp,Hum,Accel) : 2025-05-14, 3d
+    Thingy52: BLE Data Packaging & Transmission (iBeacon-like) : 2025-05-19, 2d
+    Thingy52: Advanced Sensors (Pressure,Color,Gas) & Power Mgmt : 2025-05-21, 3d
 
-    section Base Node (NRF52840DK)
-    BLE Scanner & Data Parser Dev          : 2025-05-14, 4d
-    Blockchain Core & Crypto Signing       : 2025-05-20, 4d %% Extended to allow mobile node to catch up
+    section Base Node Development (NRF52840DK)
+    NRF52840DK: BLE Scanner & Data Ingestion Logic : 2025-05-14, 4d
+    NRF52840DK: Blockchain Core Implementation & Crypto Signing : 2025-05-20, 4d
 
-    section User Interface (M5Core2)
-    M5Core2 Display & Basic UI              : 2025-05-19, 3d
-    Real-time Data Viz & Alert System       : 2025-05-22, 3d
+    section User Interface Development (M5Core2)
+    M5Core2: UI Framework Setup & Basic Data Display  : 2025-05-19, 3d
+    M5Core2: Real-time Data Visualization & Alert System : 2025-05-22, 3d
 
     section System Integration & Blockchain Network
-    Mobile-to-Base Data Flow & Initial Blockchain Commit : 2025-05-22, 4d %% Starts when Base Node Crypto is nearly done and M5Core2 UI is progressing
-    Blockchain Network & Stakeholder Data Access  : 2025-05-27, 2d
+    End-to-End Data Flow (Mobile -> Base -> Initial Blockchain Commit) : 2025-05-23, 3d
+    Blockchain Network Synchronization & Stakeholder Data Verification : 2025-05-28, 2d
 
-    section Testing & KPIs
-    KPI Verification (Integrity, Latency, Alerts, UI) : 2025-05-27, 3d %% Overlaps with final integration
-    System Stability & Final Polish       : 2025-05-29, 1d %% Shortened to fit
+    section Testing & Finalization
+    KPI Verification (Integrity, Latency, Alerts, UI, Power) : 2025-05-27, 3d
+    Final System Polish, Bug Fixing & Documentation : 2025-05-29, 1d
 
     section Milestones
     Project Milestone 1 Presentation      :milestone, 2025-05-16, 0d
