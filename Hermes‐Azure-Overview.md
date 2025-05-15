@@ -18,6 +18,7 @@ Stakeholders can visualize enviromental parameters on the m5core2, a lightweight
 Mobile Nodes:
 
  - Thingy52 Nordic Boards running ZephyrOS
+ - also Disco board
  - Environmental sensors: temperature, humidity, accelerometer (shock detection)
  - Battery power with power management
  - BLE wireless communication
@@ -26,7 +27,7 @@ Mobile Nodes:
 Base Node:
 
  - Nordic NRF52840DK
- - Network connectivity (WiFi/Ethernet)
+ - Network connectivity (WiFi)
  - Manages the blockchain 
  - Collects data from Sensor Nodes 
 
