@@ -74,4 +74,4 @@ Alert Responsiveness: Critical threshold violations trigger alerts within X seco
 
 User Interface Responsiveness: M5Core2 display updates within Z seconds of receiving new sensor data and alerts.
 
-we need one more here
+Dashboard: Electron Dashboard successfully identifies the totality of the supply chain, with node identifiers, historical data, and current data.
