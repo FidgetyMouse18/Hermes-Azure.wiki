@@ -15,6 +15,27 @@
 ## Blockchain Data Format
 ![image](https://github.com/user-attachments/assets/588995bf-87ec-4d20-8c18-3fbb8984748e)
 
+## Message Protocol Diagram
+
+```mermaid
+sequenceDiagram
+    participant MN as Mobile Node
+    participant BS as Base Station
+    participant BC as Blockchain
+    participant M5 as M5Core2
+    participant GUI as Electron GUI
+
+    MN->>BS: Send sensor data via BLE
+    BS->>BS: Timestamp and sign data
+    BS->>BC: Upload to blockchain via WiFi
+    BC->>M5: Pull data from blockchain
+    M5->>M5: Check if data exceeds thresholds
+    alt Threshold exceeded
+        M5->>M5: Trigger alert (vibration/display)
+    end
+    BC->>GUI: Pull data from blockchain
+    GUI->>GUI: Display data
+```
 
 # DIKW Pyramid Abstraction
 <img width="899" alt="Screenshot 2025-05-14 at 3 38 52 pm" src="https://github.com/user-attachments/assets/ad0520f5-3dc3-4e0a-8e3e-4a585c5855e3" />
@@ -22,7 +43,7 @@
 Our project is mainly operating in the Data and Information Levels of this pyramid.
 
 
-## Gantt
+# Gantt
 ```mermaid
 gantt
     title Hermes-Azure, Trusted Environmental Supply Chain Monitoring Timeline (Starting May 12, 2025)
