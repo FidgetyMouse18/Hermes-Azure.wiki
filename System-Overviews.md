@@ -5,8 +5,12 @@
 
 # Wireless Network Communications 
 
-## Message Protocol 
-![image](https://github.com/user-attachments/assets/321c2851-92c8-4e4c-a03d-4de325b511d4)
+## BLE Message Protocol 
+![image](https://github.com/user-attachments/assets/c6645f70-956b-4042-81e9-c5ccbc637f64)
+
+
+## Blockchain Data Format
+![image](https://github.com/user-attachments/assets/588995bf-87ec-4d20-8c18-3fbb8984748e)
 
 
 # DIKW Pyramid Abstraction
