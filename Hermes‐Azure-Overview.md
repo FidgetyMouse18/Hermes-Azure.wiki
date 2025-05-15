@@ -40,7 +40,7 @@ User Interface Node:
 
 ## Sensor Information
 
-Information from the below sensors will likely be packaged in a well-known bluetooth format such as ibeacon, and then transmitted to the base node. 
+Information from the below sensors will be packaged in a proprietary bluetooth message format, and then transmitted to the base node. 
 
 The base node will filter over UUID and other parameters to find the relevant data, then timestamp and sign the data, sending it to the cryptographically secure blockchain.
 
