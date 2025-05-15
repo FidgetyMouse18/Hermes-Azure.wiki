@@ -5,7 +5,8 @@
 
 # Wireless Network Communications 
 
-## Message Protocol Diagram 
+## Message Protocol 
+![image](https://github.com/user-attachments/assets/321c2851-92c8-4e4c-a03d-4de325b511d4)
 
 
 # DIKW Pyramid Abstraction
