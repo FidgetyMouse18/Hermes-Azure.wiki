@@ -68,10 +68,10 @@ Other Sensors may include a magnometer, as well as a combination of acceleromete
 ​
 Data Integrity: 100% verification of data authenticity through blockchain validation, with no possibility of undetected tampering.​
 
-Network Performance: <Y second latency between sensor reading and blockchain commitment under normal operation.​
+Network Performance: <1.5 second latency between sensor reading and blockchain commitment under normal operation.​
 
-Alert Responsiveness: Critical threshold violations trigger alerts within X seconds of detection.​
+Alert Responsiveness: Critical threshold violations trigger alerts within 2-3 seconds of detection.​
 
-User Interface Responsiveness: M5Core2 display updates within Z seconds of receiving new sensor data and alerts.
+User Interface Responsiveness: M5Core2 display updates within 1 second of receiving new sensor data and alerts.
 
 Dashboard: Electron Dashboard successfully identifies the totality of the supply chain, with node identifiers, historical data, and current data.
