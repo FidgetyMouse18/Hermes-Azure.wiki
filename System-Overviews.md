@@ -21,6 +21,10 @@ Our project is mainly operating in the Data and Information Levels of this pyram
 
 ## Gantt
 ```mermaid
+---
+config:
+  theme: neo
+---
 gantt
     title Hermes-Azure: Trusted Environmental Supply Chain Monitoring Timeline (Starting May 12, 2025)
     dateFormat  YYYY-MM-DD
