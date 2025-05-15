@@ -26,7 +26,7 @@ config:
   theme: neo
 ---
 gantt
-    title Hermes-Azure: Trusted Environmental Supply Chain Monitoring Timeline (Starting May 12, 2025)
+    title Hermes-Azure, Trusted Environmental Supply Chain Monitoring Timeline (Starting May 12, 2025)
     dateFormat  YYYY-MM-DD
     excludes    weekends
 
