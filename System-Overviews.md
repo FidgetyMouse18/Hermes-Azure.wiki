@@ -20,7 +20,7 @@ Our project is mainly operating in the Data and Information Levels of this pyram
 
 
 ## Gantt
-'''mermaid
+```mermaid
 title Hermes-Azure Project Timeline (Starting May 12, 2025)
     dateFormat  YYYY-MM-DD
     excludes    weekends
@@ -54,4 +54,4 @@ title Hermes-Azure Project Timeline (Starting May 12, 2025)
     section Milestones
     Project Milestone 1 Presentation      :milestone, 2025-05-16, 0d
     Final Project Submission              :milestone, 2025-05-30, 0d
-'''
+```
