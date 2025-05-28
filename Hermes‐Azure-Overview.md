@@ -18,17 +18,16 @@ Stakeholders can visualize enviromental parameters on the m5core2, a lightweight
 Mobile Nodes:
 
  - Thingy52 Nordic Boards running ZephyrOS
- - also Disco board
- - Environmental sensors: temperature, humidity, accelerometer (shock detection)
+ - Environmental sensors: temperature, humidity, pressure, tvoc, rgb light and accelerometer
  - Battery power with power management
  - BLE wireless communication
 
 
 Base Node:
 
- - Nordic NRF52840DK
+ - Disco L475 IOT01
  - Network connectivity (WiFi)
- - Manages the blockchain 
+ - Data uploader for Blockchain
  - Collects data from Sensor Nodes 
 
 
@@ -37,11 +36,11 @@ User Interface Node:
  - M5Core2 (serving as an actuator with display and vibration capabilities)
  - Touchscreen interface for configuration and alerts
  - Real-time visualization of environmental data
- - Warnings if enviromental parameters exceed predefined thresholds
+ - Warnings if environmental parameters exceed predefined thresholds
 
 ## Sensor Information
 
-Information from the below sensors will be packaged in a proprietary bluetooth message format, and then transmitted to the base node. 
+Information from the below sensors will be packaged in a proprietary Bluetooth message format, and then transmitted to the base node. 
 
 The base node will filter over UUID and other parameters to find the relevant data, then timestamp and sign the data, sending it to the cryptographically secure blockchain.
 
@@ -53,6 +52,10 @@ The base node will filter over UUID and other parameters to find the relevant da
 - HTS221 Sensor on Thingy52 
 - Measures Humidity from 0 - 100%
 
+### Temperature Sensor 
+- HTS221 Sensor on Thingy52 
+- Measures temperature in °C
+
 ### Colour Sensor 
 - BH1745NUC Sensor on Thingy52
 - For Light Sensitive products 
@@ -62,14 +65,15 @@ The base node will filter over UUID and other parameters to find the relevant da
 - CCS811 Sensor on Thingy52 
 - Measures TVOC
 
-Other Sensors may include a magnometer, as well as a combination of accelerometer + microphone on the thingy52 to detect impact collisions.
-
+### Acceleration Sensor 
+- LIS2DH12 Sensor on Thingy52 
+- Measures Acceleration in x, y and z axis
 
 # Deliverables and KPIs 
 ​
 Data Integrity: 100% verification of data authenticity through blockchain validation, with no possibility of undetected tampering.​
 
-Network Performance: <1.5 second latency between sensor reading and blockchain commitment under normal operation.​
+Network Performance: <10 second latency between sensor reading and blockchain commitment under normal operation.​
 
 Alert Responsiveness: Critical threshold violations trigger alerts within 2-3 seconds of detection.​
 
