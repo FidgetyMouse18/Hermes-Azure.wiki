@@ -69,6 +69,31 @@ The base node will filter over UUID and other parameters to find the relevant da
 - LIS2DH12 Sensor on Thingy52 
 - Measures Acceleration in x, y and z axis
 
+## Blockchain Integration
+
+**Summary**  
+Hermes-Azure leverages Hyperledger Fabric to record and manage sensor data. Hyperledger Fabric is an open-source, enterprise-grade permissioned distributed ledger technology (DLT) platform designed for enterprise contexts, offering a modular and versatile architecture that satisfies diverse industry use cases and advanced privacy controls to ensure data is shared only among authorized participants.
+
+### Network Architecture  
+The network comprises four primary components:  
+- **Ordering Service** for establishing consensus via Raft, sequencing transactions into blocks
+- A private channel named **`sensordata`** that isolates sensor-data transactions among participating peers  
+- **Peer nodes** that validate, endorse, and commit transactions to the ledger
+
+### Components
+
+#### Ordering Service  
+The ordering service sequences endorsed transactions into blocks and distributes them to peers, ensuring total order and consistency.
+
+#### Channel: `sensordata`  
+A channel in Fabric is a private "subnet" of communication for a defined set of organizations, shared ledger, chaincodes, and nodes.
+
+#### Peer Nodes  
+Peers host both the ledger and chaincode container, validate transaction proposals, endorse them, and maintain world state. Hermes-Azure deploys the `sensorCC` chaincode on multiple peers across Org1 and Org2 to achieve redundancy and horizontal scaling.
+
+#### Chaincode: `sensorCC`  
+Chaincode is Fabric's smart contracting system for processing sensor readings, enforcing validation, and committing data to the ledger. It runs in isolated Docker containers, decoupled from ordering, for security and modularity.
+
 # Deliverables and KPIs 
 ​
 Data Integrity: 100% verification of data authenticity through blockchain validation, with no possibility of undetected tampering.​
