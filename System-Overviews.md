@@ -9,11 +9,14 @@
 # Wireless Network Communications 
 
 ## BLE Message Protocol 
-![image](https://github.com/user-attachments/assets/c6645f70-956b-4042-81e9-c5ccbc637f64)
+![BLE Message](https://github.com/user-attachments/assets/65485138-d568-41d5-8dfd-a2c3fc4aa96b)
 
 
 ## Blockchain Data Format
-![image](https://github.com/user-attachments/assets/588995bf-87ec-4d20-8c18-3fbb8984748e)
+![Blockchain](https://github.com/user-attachments/assets/50f20dd6-9204-49a8-b67c-6d14e34004df)
+
+## Blockchain Diagram
+![Blockchain drawio](https://github.com/user-attachments/assets/c17a594c-ca98-4496-af49-0fefd34a1b7a)
 
 ## Message Protocol Diagram
 
